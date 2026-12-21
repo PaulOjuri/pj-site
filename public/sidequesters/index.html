@@ -314,29 +314,20 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 .rail__nav button:hover{background:var(--sun);color:var(--ink);border-color:var(--sun)}
 .kit__rail{min-width:0}
 
-/* Albania */
-.alb{display:grid;gap:clamp(2rem,5vw,4rem);align-items:start}
-@media (min-width:60em){.alb{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
-.alb__stamps{display:flex;flex-wrap:wrap;gap:1.2rem 1.6rem;align-items:center;margin-top:.5rem}
-.alb__stamps .stamp{font-size:clamp(1.25rem,2.6vw,1.9rem)}
-.alb__stamps .stamp:nth-child(2){--tilt:3deg;color:var(--sun)}
-.alb__stamps .stamp:nth-child(3){--tilt:-7deg}
-.log{display:grid;gap:0;background:var(--paper);color:var(--ink);border:2.5px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink);overflow:hidden}
-.log > li{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:1rem;padding:1.1rem 1.25rem;border-bottom:1.5px solid var(--rule)}
-.log > li:last-child{border-bottom:0}
+/* previous trips */
+.trips{display:grid;gap:var(--gap)}
+.trip{display:grid;gap:clamp(1.25rem,3vw,2.5rem);align-items:start;padding:clamp(1.25rem,3vw,2rem);background:var(--paper);color:var(--ink);border:2.5px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink)}
+@media (min-width:56em){.trip{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.trip__head{display:flex;flex-direction:column;align-items:flex-start;gap:.7rem;min-width:0}
+.trip__head h3{font-size:clamp(1.4rem,2.6vw,1.9rem);font-weight:800;letter-spacing:-.01em}
+.trip__head .mono{font-weight:600;color:var(--ink-soft)}
+.trip__head .stamp{font-size:1.25rem;color:var(--red);margin-top:.4rem}
+.log{display:grid;gap:0;min-width:0}
+.log > li{display:grid;grid-template-columns:4.6rem minmax(0,1fr);gap:1rem;padding:1rem 0;border-bottom:1.5px solid var(--rule)}
+.log > li:first-child{padding-top:0}
+.log > li:last-child{border-bottom:0;padding-bottom:0}
 .log b{font:700 .9375rem/1.3 var(--display)}
 .log small{display:block;font:500 .75rem/1.3 var(--mono);color:var(--ink-soft);margin-top:.2rem}
-
-/* quest log */
-.quests3{display:grid;gap:1rem}
-@media (min-width:52em){.quests3{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.q3{display:flex;flex-direction:column;gap:.7rem;padding:1.3rem 1.25rem;border:2.5px solid var(--ink);border-radius:14px;background:var(--chip);min-width:0}
-.q3 .mono{font-weight:600}
-.q3 h3{font-size:1.35rem}
-.q3 .stamp{align-self:flex-start;font-size:1.15rem;margin-top:auto;background:var(--paper)}
-.q3--done{--chip:var(--mist)}.q3--done .stamp{color:var(--red)}
-.q3--now{--chip:var(--pink)}.q3--now .stamp{color:var(--cobalt);--tilt:3deg}
-.q3--next{--chip:var(--paper);border-style:dashed}.q3--next .stamp{color:var(--ink-soft);--tilt:-2deg}
 
 /* faq */
 .faq{display:grid;gap:.7rem;max-width:48rem}
@@ -406,7 +397,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
   .day__art{width:min(58%,12rem)}
   .ledger__row{grid-template-columns:minmax(0,1fr) auto;gap:.1rem .75rem}
   .ledger__row > span{grid-column:1 / -1}
-  .pass,.ledger,.log,.qcard{box-shadow:5px 5px 0 var(--ink)}
+  .pass,.ledger,.trip,.qcard{box-shadow:5px 5px 0 var(--ink)}
   .cards{margin-inline:.25rem}
 }
 @media (max-width:55.99em) and (max-height:31rem){
@@ -461,7 +452,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
       <a href="#malta">Malta 2027</a>
       <a href="#book">Book</a>
       <a href="#quests">Side quests</a>
-      <a href="#albania">Albania</a>
+      <a href="#trips">Previous trips</a>
       <a href="#faq">Questions</a>
     </nav>
     <a class="btn btn--red btn--sm" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up</a>
@@ -771,37 +762,30 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
   </div>
 </section>
 
-<section class="band b-red band--tear on-dark" id="albania" style="--prev:var(--ink)">
-  <div class="wrap alb">
-    <div class="stack">
-      <h2>Albania was the first one</h2>
-      <p class="lede">Our first trip flew from Charleroi to Tirana on 20 November 2026 and came home two days later. We all stayed in one house, saw the city by day and went out in Blloku at night. Malta works the same way.</p>
-      <div class="alb__stamps" aria-hidden="true">
-        <span class="stamp">Tirana</span>
-        <span class="stamp">20–22 Nov 2026</span>
-        <span class="stamp">Quest complete</span>
-      </div>
-    </div>
-    <ol class="log">
-      <li><div><b>Fri</b><small>20 Nov</small></div><p>Skanderbeg Square, Et'hem Bey Mosque and Bunk'Art 2. Lunch at Pazari i Ri, the new bazaar. Welcome dinner, then a bar crawl through Blloku.</p></li>
-      <li><div><b>Sat</b><small>21 Nov</small></div><p>Board games at the house, then the Dajti Ekspres cable car and lunch above the city. The Pyramid of Tirana in the afternoon. Round two in Blloku, with karaoke and a club to finish.</p></li>
-      <li><div><b>Sun</b><small>22 Nov</small></div><p>Brunch and coffee at Pazari i Ri, then the afternoon flight back to Charleroi.</p></li>
-    </ol>
-  </div>
-</section>
-
-<section class="band b-paper band--tear" id="log" style="--prev:var(--red)">
+<section class="band b-red band--tear on-dark" id="trips" style="--prev:var(--ink)">
   <div class="wrap">
-    <div class="head"><h2>The quest log</h2></div>
-    <div class="quests3">
-      <article class="q3 q3--done"><p class="mono">Trip 1, 20–22 Nov 2026</p><h3>Tirana, Albania</h3><p>Our first trip, a weekend in Tirana.</p><span class="stamp">Completed</span></article>
-      <article class="q3 q3--now"><p class="mono">Trip 2, 4–7 Feb 2027</p><h3>Malta</h3><p>Carnival weekend, 20 spots, €450.</p><span class="stamp" data-trip-state>Now boarding</span></article>
-      <article class="q3 q3--next"><p class="mono">Trip 3</p><h3>Not announced yet</h3><p>Got a place in mind? Email <a class="link-plain" href="mailto:gosidequesters@gmail.com?subject=Idea%20for%20the%20next%20trip">gosidequesters@gmail.com</a></p><span class="stamp">To be announced</span></article>
+    <div class="head">
+      <h2>Previous trips</h2>
+    </div>
+    <div class="trips">
+      <article class="trip">
+        <div class="trip__head">
+          <p class="mono">20–22 November 2026</p>
+          <h3>Tirana, Albania</h3>
+          <p>Our first trip. We flew from Charleroi, all stayed in one house, saw the city by day and went out in Blloku at night.</p>
+          <span class="stamp">Completed</span>
+        </div>
+        <ol class="log">
+          <li><div><b>Fri</b><small>20 Nov</small></div><p>Skanderbeg Square, Et'hem Bey Mosque and Bunk'Art 2. Lunch at Pazari i Ri, the new bazaar. Welcome dinner, then a bar crawl through Blloku.</p></li>
+          <li><div><b>Sat</b><small>21 Nov</small></div><p>Board games at the house, then the Dajti Ekspres cable car and lunch above the city. The Pyramid of Tirana in the afternoon. Round two in Blloku, with karaoke and a club to finish.</p></li>
+          <li><div><b>Sun</b><small>22 Nov</small></div><p>Brunch and coffee at Pazari i Ri, then the afternoon flight back to Charleroi.</p></li>
+        </ol>
+      </article>
     </div>
   </div>
 </section>
 
-<section class="band b-mist band--tear" id="faq" style="--prev:var(--paper)">
+<section class="band b-mist band--tear" id="faq" style="--prev:var(--red)">
   <div class="wrap">
     <div class="head"><h2>Questions people ask</h2></div>
     <div class="faq">
@@ -813,6 +797,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
       <details><summary>What ID do I need?</summary><p>A valid ID card or passport, with your name exactly as on your booking. If you are not travelling on an EU passport, check your own entry rules before you book.</p></details>
       <details><summary>Will photos of me end up online?</summary><p>We may share trip photos on our socials. You can opt out in the sign-up form.</p></details>
       <details><summary>Where do we leave from?</summary><p>Brussels South Charleroi Airport. Both trips so far fly from there.</p></details>
+      <details><summary>Where is the trip after Malta?</summary><p>Not announced yet. If you have a place in mind, email gosidequesters@gmail.com.</p></details>
     </div>
   </div>
 </section>
