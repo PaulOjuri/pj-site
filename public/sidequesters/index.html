@@ -15,6 +15,8 @@
 <meta property="og:image" content="https://paulojuri.com/sidequesters/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" type="image/svg+xml" href="/sidequesters/assets/logo/sidequesters-mark-small-red.svg">
+<link rel="preload" as="font" type="font/woff2" href="/sidequesters/assets/fonts/unbounded-latin-800-normal.woff2" crossorigin>
+<link rel="preload" as="image" href="/sidequesters/assets/img/malta-carnival-car.webp" fetchpriority="high">
 <style>
 /* Layout: the site is a travel document. Full-width colour bands stacked like boarding passes,
    joined by perforated tear lines; stamps are the only ornament; copy is left-aligned. */
@@ -44,7 +46,7 @@
   --body:"Onest","Segoe UI",system-ui,-apple-system,sans-serif;
   --mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
   --stencil:"Big Shoulders Stencil","Impact","Arial Narrow",sans-serif;
-  --fs-hero:clamp(2.05rem,4.5vw,3.55rem);
+  --fs-hero:clamp(1.6rem,min(4.5vw,7svh),3.55rem);
   --fs-h2:clamp(1.7rem,3.7vw,2.9rem);
   --fs-h3:clamp(1.05rem,1.6vw,1.25rem);
   --fs-body:1.0625rem;
@@ -56,8 +58,8 @@
   color-scheme:light;
 }
 *,*::before,*::after{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:6.5rem}
-body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:var(--fs-body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+html{scroll-behavior:smooth;scroll-padding-top:calc(var(--top-h,5.4rem) + 2px)}
+body{margin:0;-webkit-text-size-adjust:100%;text-size-adjust:100%;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:var(--fs-body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
 img{display:block;max-width:100%;height:auto}
 [hidden]{display:none!important}
@@ -107,7 +109,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
   padding:.42em .7em .36em;border:.14em solid currentColor;border-radius:.4em;outline:.06em solid currentColor;outline-offset:-.3em;transform:rotate(var(--tilt,-4deg));white-space:nowrap}
 .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.1rem;padding:.6rem 1.3rem;border:2.5px solid var(--ink);border-radius:10px;
   background:var(--btn,var(--paper));color:var(--btn-fg,var(--ink));font:700 1rem/1.2 var(--body);text-decoration:none;cursor:pointer;box-shadow:var(--hard);transition:transform .12s,box-shadow .12s}
-.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+@media (hover:hover){.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}}
 .btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
 .btn--sun{--btn:var(--sun)}
 .btn--red{--btn:var(--red);--btn-fg:var(--paper)}
@@ -116,6 +118,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 .btn--sm{min-height:2.75rem;padding:.4rem 1rem;font-size:.9375rem;box-shadow:3px 3px 0 var(--ink)}
 .btn--plain{box-shadow:none;border-width:2px}
 .btn--plain:hover,.btn--plain:active{transform:none;box-shadow:none;background:var(--mist)}
+.btn--plain:active{transform:none}
 .btn[aria-disabled="true"]{--btn:var(--mist);--btn-fg:var(--ink-soft);box-shadow:none;pointer-events:none}
 .cta-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
 .copy{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:.3rem .75rem;border:2px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:600 .875rem/1 var(--body);cursor:pointer}
@@ -131,7 +134,14 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 .top nav a{text-decoration:none;padding:.5rem 0;border-bottom:3px solid transparent}
 .top nav a:hover{border-color:var(--red)}
 .top .btn{margin-left:auto}
-@media (min-width:56em){.top nav{display:flex}.top .btn{margin-left:0}}
+.menu-btn{flex:none;display:grid;place-items:center;width:2.75rem;height:2.75rem;border:2.5px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);cursor:pointer}
+.menu-btn svg{width:1.35rem;height:1.35rem}
+@media (min-width:56em){.top nav{display:flex}.top .btn{margin-left:0}.menu-btn{display:none}}
+@media (max-width:55.99em){
+  .top.is-open nav{display:flex;flex-direction:column;gap:0;position:absolute;left:0;right:0;top:100%;margin:0;padding:.35rem max(16px,env(safe-area-inset-right,0px)) .6rem max(16px,env(safe-area-inset-left,0px));background:var(--paper);border-bottom:2.5px solid var(--ink);box-shadow:0 10px 0 rgba(11,27,58,.12);font-size:1.0625rem}
+  .top.is-open nav a{display:flex;align-items:center;min-height:3rem;padding:0;border-bottom:1.5px solid var(--rule)}
+  .top.is-open nav a:last-child{border-bottom:0}
+}
 .route{display:flex;align-items:center;gap:.6rem;padding-block:.3rem;background:var(--ink);color:var(--paper);font:500 .6875rem/1 var(--mono);letter-spacing:.06em}
 .route__in{display:flex;align-items:center;gap:.6rem;width:100%}
 .route__line{position:relative;flex:1;height:1rem;--p:0}
@@ -141,27 +151,32 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 .route__plane svg{display:block;width:1rem;height:1rem;fill:currentColor;transform:rotate(45deg)}
 
 /* hero */
-.hero{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(2rem,4vw,3rem);overflow:hidden}
-.hero__grid{display:grid;gap:clamp(2rem,5vw,4rem);align-items:center}
+.fold{display:flex;flex-direction:column;min-height:calc(100vh - var(--top-h,5.4rem));min-height:calc(100svh - var(--top-h,5.4rem) - env(safe-area-inset-top,0px) - env(safe-area-inset-bottom,0px))}
+.fold .hero{flex:1 0 auto;display:flex;flex-direction:column}
+.fold .hero > .wrap{flex:1 0 auto;display:flex;flex-direction:column;width:100%}
+.fold .ticker{flex:none}
+.hero{padding-block:clamp(1.25rem,4.5svh,4rem) clamp(1.1rem,3.5svh,2.75rem);overflow:hidden}
+.hero__grid{flex:1 0 auto;display:grid;gap:clamp(2rem,5vw,4rem);align-items:center;align-content:center}
 @media (min-width:56em){.hero__grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}}
-.hero__copy{display:flex;flex-direction:column;gap:1.5rem;min-width:0}
+.hero__copy{display:flex;flex-direction:column;gap:clamp(.9rem,2.6svh,1.5rem);min-width:0}
 .hero .routeline{display:flex;align-items:center;gap:.75rem;max-width:30rem}
 .hero .routeline i{flex:1;border-top:1.5px dashed currentColor;opacity:.7}
-.hero__art{position:relative;justify-self:center;width:min(76%,22rem);margin-block:.75rem 4rem}
+.hero__art{position:relative;justify-self:center;width:min(76%,22rem,32svh);margin-block:.5rem clamp(2rem,6.5svh,4rem)}
 .photo{background:var(--paper);padding:.6rem .6rem 0;border:2.5px solid var(--ink);border-radius:6px;box-shadow:8px 8px 0 var(--ink);transform:rotate(var(--tilt,2.5deg));color:var(--ink)}
 .photo img{width:100%;border-radius:2px;border:2px solid var(--ink)}
 .photo figcaption{padding:.55rem .2rem .6rem;font:600 .8125rem/1.3 var(--mono)}
 .hero__art figcaption{text-align:right}
-.hero__logo{position:absolute;left:-9%;bottom:-3.7rem;width:66%;filter:drop-shadow(0 0 0 transparent);animation:thunk .55s cubic-bezier(.2,1.4,.4,1) .35s backwards}
+.hero__logo{position:absolute;left:-9%;bottom:-12%;width:66%;filter:drop-shadow(0 0 0 transparent);animation:thunk .55s cubic-bezier(.2,1.4,.4,1) .35s backwards}
 .hero__logo-bg{background:var(--red);padding:.5rem .7rem;border:2.5px solid var(--ink);border-radius:8px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-3deg)}
 .hero__tag{position:absolute;right:-6%;top:-5%;font-size:1.5rem;color:var(--ink);background:var(--sun);--tilt:7deg;box-shadow:4px 4px 0 var(--ink)}
 @keyframes thunk{from{transform:scale(1.9) rotate(-14deg);opacity:0}}
-.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(2rem,4vw,3rem);background:var(--ink);border:2.5px solid var(--ink);border-radius:10px;box-shadow:6px 6px 0 var(--sun);overflow:hidden}
-@media (min-width:56em){.board{grid-template-columns:1fr 1.15fr .8fr 1.5fr}}
-.board > div{display:flex;flex-direction:column;gap:.35rem;padding:1rem 1.1rem;border:1px solid rgba(255,255,255,.14);min-width:0}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(1.1rem,3.5svh,3rem);margin-bottom:6px;background:var(--ink);border:2.5px solid var(--ink);border-radius:10px;box-shadow:6px 6px 0 var(--sun);overflow:hidden}
+@media (min-width:56em){.board{grid-template-columns:1fr 1.5fr .8fr 1.3fr}}
+.board > div{display:flex;flex-direction:column;gap:.35rem;padding:clamp(.55rem,1.8svh,1rem) 1.1rem;border:1px solid rgba(255,255,255,.14);min-width:0}
 .board dt{font:500 .75rem/1.2 var(--mono);color:#B4C0DF}
 .board dd{font:600 clamp(1rem,1.9vw,1.3rem)/1.2 var(--mono);color:var(--sun);font-variant-numeric:tabular-nums}
 .board dd small{font-size:.7em;color:var(--paper);font-weight:500}
+.board .sm{display:none}
 
 /* ticker */
 .ticker{--bg:var(--sun);padding-block:.85rem;overflow:hidden;border-block:2.5px solid var(--ink)}
@@ -340,7 +355,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 .foot__tag{font:800 clamp(1.4rem,3vw,2rem)/1.1 var(--display);letter-spacing:-.02em}
 .contact{display:grid;gap:.8rem}
 .contact__row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
-.contact__row a{font-weight:600;font-size:1.125rem;text-underline-offset:.2em;overflow-wrap:anywhere}
+.contact__row a{display:inline-flex;align-items:center;min-height:2.75rem;font-weight:600;font-size:1.125rem;text-underline-offset:.2em;overflow-wrap:anywhere}
 .foot small{display:block;margin-top:2rem;font-size:.875rem;opacity:.85}
 
 /* mobile dock */
@@ -350,15 +365,75 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 .dock p{font-size:.875rem;line-height:1.25}
 .dock b{color:var(--sun)}
 .dock .btn{box-shadow:none;border-color:var(--sun)}
+.dock{visibility:hidden;transform:translateY(100%);transition:transform .22s ease-out,visibility 0s .22s}
+.dock.is-on{visibility:visible;transform:none;transition:transform .22s ease-out}
 @media (max-width:55.99em){:root{--dock:4.5rem}}
 @media (min-width:56em){.dock{display:none}}
 .toast{position:fixed;left:50%;bottom:calc(var(--dock,0px) + 1.25rem + env(safe-area-inset-bottom,0px));z-index:40;transform:translateX(-50%);padding:.7rem 1.1rem;border-radius:99px;background:var(--ink);color:var(--paper);border:2px solid var(--sun);font-weight:600;font-size:.9375rem;white-space:nowrap}
+
+/* phones and small tablets */
+@media (max-width:55.99em){
+  :root{--fs-hero:clamp(1.5rem,min(8.2vw,5.4svh),2.05rem);--band-y:clamp(2.75rem,9vw,4rem)}
+  .top__in{min-height:3.5rem;gap:.6rem}
+  .top__logo img{width:8.6rem}
+  .hero{padding-block:1.15rem .9rem}
+  .hero__grid{display:flex;flex-direction:column;align-items:stretch;gap:.95rem}
+  .hero__copy{gap:.8rem}
+  .hero .routeline,.lede__lg{display:none}
+  .hero .lede{font-size:1rem;line-height:1.45}
+  .hero .cta-row{gap:.7rem;flex-wrap:nowrap}
+  .hero .cta-row .btn{flex:1 1 0;min-width:0;padding-inline:.5rem;text-align:center}
+  .hero__art{flex:1 1 0;min-height:0;max-height:62svh;width:auto;margin:.15rem .4rem .25rem;justify-self:auto;container-type:size}
+  .hero__art .photo{position:absolute;inset:0;display:flex;flex-direction:column;padding:.4rem .4rem 0;box-shadow:5px 5px 0 var(--ink);--tilt:-1.2deg}
+  .hero__art .photo img{flex:1 1 0;min-height:0;height:0;object-fit:cover;object-position:50% 60%}
+  .hero__art .photo figcaption{flex:none;padding:.35rem .15rem .4rem;font-size:.75rem}
+  .hero__logo{display:none}
+  .hero__tag{right:.5rem;top:-.55rem;font-size:1.05rem;box-shadow:3px 3px 0 var(--ink)}
+  @container (max-height:7.5rem){.hero__art .photo,.hero__art .hero__tag{display:none}}
+  .board{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:.85rem;margin-bottom:4px;box-shadow:4px 4px 0 var(--sun)}
+  .board .lg{display:none}
+  .board > div{padding:.6rem .8rem .65rem;gap:.25rem}
+  .board dt{font-size:.6875rem}
+  .board dd{font-size:clamp(.8rem,3.9vw,1rem);white-space:nowrap}
+  .ticker{padding-block:.7rem}
+  .ticker li{font-size:1.15rem}
+  .how__art{order:2;width:min(62%,14rem)}
+  .tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.4rem;overflow:visible;padding:0;margin:0}
+  .tab{min-width:0;padding:.55rem .5rem;font-size:.9375rem}
+  .tab .mo{display:none}
+  .tab small{font-size:.6875rem}
+  .tab[aria-selected="true"]{box-shadow:3px 3px 0 var(--ink)}
+  .day__art{width:min(58%,12rem)}
+  .ledger__row{grid-template-columns:minmax(0,1fr) auto;gap:.1rem .75rem}
+  .ledger__row > span{grid-column:1 / -1}
+  .pass,.ledger,.log,.qcard{box-shadow:5px 5px 0 var(--ink)}
+  .cards{margin-inline:.25rem}
+}
+@media (max-width:55.99em) and (max-height:31rem){
+  .hero .lede{display:none}
+}
+@media (min-width:56em) and (max-height:46rem){
+  .hero{padding-block:1.1rem .85rem}
+  .hero .routeline,.lede__lg{display:none}
+  .hero .lede{font-size:1.0625rem}
+  .hero .btn{min-height:2.75rem}
+  .hero__art{width:min(76%,22rem,30svh);margin-block:.25rem 2rem}
+  .hero__art .photo{padding-bottom:.6rem}
+  .hero__art figcaption{display:none}
+  .board{margin-top:.85rem}
+  .ticker{padding-block:.6rem}
+  .ticker li{font-size:1.15rem}
+}
+@media (max-width:21em){
+  .hero .cta-row{flex-wrap:wrap}
+  .hero .cta-row .btn{flex:1 1 100%}
+}
 
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   .ticker__track{animation:none}
   .hero__logo,.qcard.is-new{animation:none}
-  .btn{transition:none}
+  .btn,.dock,.dock.is-on{transition:none}
 }
 </style>
 </head>
@@ -372,6 +447,8 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
   <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
   <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
   <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol>
+  <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
 </svg>
 
@@ -380,7 +457,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 <header class="top">
   <div class="wrap top__in">
     <a class="top__logo" href="#top"><img src="/sidequesters/assets/logo/sidequesters-stamp-level-red.svg" alt="Sidequesters, back to top" width="154" height="37"></a>
-    <nav aria-label="Sections">
+    <nav aria-label="Sections" id="nav">
       <a href="#malta">Malta 2027</a>
       <a href="#book">Book</a>
       <a href="#quests">Side quests</a>
@@ -388,6 +465,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
       <a href="#faq">Questions</a>
     </nav>
     <a class="btn btn--red btn--sm" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up</a>
+    <button class="menu-btn" type="button" id="menuBtn" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg class="i" aria-hidden="true"><use href="#i-menu"/></svg></button>
   </div>
   <div class="route" aria-hidden="true">
     <div class="wrap route__in">
@@ -400,13 +478,14 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
 
 <main id="main">
 
+<div class="fold">
 <section class="band b-cobalt hero on-dark" id="top">
   <div class="wrap">
     <div class="hero__grid">
       <div class="hero__copy">
         <p class="mono routeline"><span>CRL Charleroi</span><i></i><svg class="i i--plane" aria-hidden="true"><use href="#i-plane"/></svg><i></i><span>somewhere good</span></p>
         <h1>Group weekends abroad. We plan it, you show up.</h1>
-        <p class="lede">Sidequesters runs short group trips from Belgium. We book the flights and the house and plan the days. The next one is Malta, on carnival weekend.</p>
+        <p class="lede"><span class="lede__lg">Sidequesters runs short group trips from Belgium. </span>We book the flights and the house and plan the days. The next one is Malta on carnival weekend, 4–7 February 2027.</p>
         <div class="cta-row">
           <a class="btn btn--sun" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up for Malta</a>
           <a class="btn btn--cobalt" href="#malta" style="border-color:var(--paper);box-shadow:5px 5px 0 var(--paper)">See the trip</a>
@@ -422,8 +501,8 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
       </div>
     </div>
     <dl class="board" aria-label="Next departure">
-      <div><dt>Next departure</dt><dd>MLA Malta</dd></div>
-      <div><dt>Dates</dt><dd>Thu 4 – Sun 7 Feb 2027</dd></div>
+      <div class="lg"><dt>Next departure</dt><dd>MLA Malta</dd></div>
+      <div class="lg"><dt>Dates</dt><dd>Thu 4 – Sun 7 Feb 2027</dd></div>
       <div><dt>Spots left</dt><dd><span data-spots-left>13</span> <small>of <span data-spots-total>20</span></small></dd></div>
       <div><dt data-cd-label>Sign-up closes in</dt><dd class="num" data-cd-inline>31 December 2026</dd></div>
     </dl>
@@ -435,6 +514,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
     <ul><li>Malta, 4–7 February 2027</li><li>20 spots</li><li>€450 per person</li><li>Flights from Charleroi</li><li>Carnival weekend</li><li>Sign-up closes 31 December</li><li>Go live a little</li></ul>
     <ul><li>Malta, 4–7 February 2027</li><li>20 spots</li><li>€450 per person</li><li>Flights from Charleroi</li><li>Carnival weekend</li><li>Sign-up closes 31 December</li><li>Go live a little</li></ul>
   </div>
+</div>
 </div>
 
 <section class="band b-paper" id="how">
@@ -513,10 +593,10 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
       <p class="lede">The plan for each day. Pick one.</p>
     </div>
     <div class="tabs" role="tablist" aria-label="Malta itinerary by day">
-      <button class="tab" role="tab" id="tab-thu" aria-controls="day-thu" aria-selected="true">Thu 4 Feb<small>Arrive</small></button>
-      <button class="tab" role="tab" id="tab-fri" aria-controls="day-fri" aria-selected="false" tabindex="-1">Fri 5 Feb<small>Valletta</small></button>
-      <button class="tab" role="tab" id="tab-sat" aria-controls="day-sat" aria-selected="false" tabindex="-1">Sat 6 Feb<small>Carnival</small></button>
-      <button class="tab" role="tab" id="tab-sun" aria-controls="day-sun" aria-selected="false" tabindex="-1">Sun 7 Feb<small>Home</small></button>
+      <button class="tab" role="tab" id="tab-thu" aria-controls="day-thu" aria-selected="true">Thu 4<span class="mo"> Feb</span><small>Arrive</small></button>
+      <button class="tab" role="tab" id="tab-fri" aria-controls="day-fri" aria-selected="false" tabindex="-1">Fri 5<span class="mo"> Feb</span><small>Valletta</small></button>
+      <button class="tab" role="tab" id="tab-sat" aria-controls="day-sat" aria-selected="false" tabindex="-1">Sat 6<span class="mo"> Feb</span><small>Carnival</small></button>
+      <button class="tab" role="tab" id="tab-sun" aria-controls="day-sun" aria-selected="false" tabindex="-1">Sun 7<span class="mo"> Feb</span><small>Home</small></button>
     </div>
     <div class="day" role="tabpanel" id="day-thu" aria-labelledby="tab-thu" tabindex="0">
       <div>
@@ -597,7 +677,7 @@ svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
             <p>Use the bank details here, with your name exactly as on your ID in the reference.</p>
           </div></li>
         </ol>
-        <p><a class="btn btn--plain btn--sm" href="/sidequesters/materials/sidequesters-malta-2027.ics"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Add the deadline and trip to your calendar</a></p>
+        <p><a class="btn btn--plain btn--sm" href="/sidequesters/materials/sidequesters-malta-2027.ics"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Add both dates to your calendar</a></p>
       </div>
       <div class="ledger">
         <div class="ledger__row"><span>IBAN</span><b class="mono" id="iban">BE61 6507 7580 5017</b><button class="copy" type="button" id="copy-iban" data-copy="BE61 6507 7580 5017" data-what="IBAN"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
@@ -821,10 +901,31 @@ var TRIP = {
   }
   tick(); setInterval(tick, 1000);
 
-  /* plane on the route line follows the scroll */
-  var line = $('#routeLine'), ticking = false;
+  /* the first screen ends exactly at the bottom of the window: tell the CSS how tall the header is */
+  var top = $('.top');
+  function measure() { document.documentElement.style.setProperty('--top-h', top.getBoundingClientRect().height + 'px'); }
+  measure(); window.addEventListener('resize', measure);
+  if (window.ResizeObserver) new ResizeObserver(measure).observe(top);
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(measure);
+
+  /* phone menu */
+  var menuBtn = $('#menuBtn');
+  function setMenu(open) {
+    top.classList.toggle('is-open', open);
+    menuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+    menuBtn.setAttribute('aria-label', open ? 'Close menu' : 'Menu');
+    menuBtn.querySelector('use').setAttribute('href', open ? '#i-close' : '#i-menu');
+  }
+  menuBtn.addEventListener('click', function () { setMenu(!top.classList.contains('is-open')); });
+  $$('#nav a').forEach(function (a) { a.addEventListener('click', function () { setMenu(false); }); });
+  document.addEventListener('keydown', function (e) { if (e.key === 'Escape' && top.classList.contains('is-open')) { setMenu(false); menuBtn.focus(); } });
+  document.addEventListener('click', function (e) { if (top.classList.contains('is-open') && !top.contains(e.target)) setMenu(false); });
+
+  /* plane on the route line follows the scroll; the phone sign-up bar waits until the first screen has moved */
+  var line = $('#routeLine'), dock = $('#dock'), ticking = false;
   function place() {
     ticking = false;
+    dock.classList.toggle('is-on', window.scrollY > 24);
     var max = document.documentElement.scrollHeight - window.innerHeight;
     line.style.setProperty('--p', max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)).toFixed(4) : 0);
   }
