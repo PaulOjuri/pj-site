@@ -1,0 +1,23 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Sidequesters//Malta 2027//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:malta-2027-deadline@sidequesters
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20261231
+DTEND;VALUE=DATE:20270101
+SUMMARY:Sidequesters Malta: sign-up and payment deadline
+DESCRIPTION:Sign up at https://forms.gle/wQMA1USoxsXgyY2a8 and pay EUR 450 by bank transfer. Questions: gosidequesters@gmail.com
+END:VEVENT
+BEGIN:VEVENT
+UID:malta-2027-trip@sidequesters
+DTSTAMP:20261221T120000Z
+DTSTART;VALUE=DATE:20270204
+DTEND;VALUE=DATE:20270208
+SUMMARY:Sidequesters: Malta
+LOCATION:Malta
+DESCRIPTION:Thu 4 to Sun 7 February 2027. Flights from Charleroi. Questions: gosidequesters@gmail.com
+END:VEVENT
+END:VCALENDAR

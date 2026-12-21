@@ -1,0 +1,927 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sidequesters: group weekends abroad, from Belgium</title>
+<meta name="description" content="Sidequesters runs group weekends abroad from Belgium. The next trip is Malta on carnival weekend, 4–7 February 2027, 20 spots, €450 with flights from Charleroi.">
+<meta name="theme-color" content="#1238B0">
+<!-- When the site moves to its own domain, change the three paulojuri.com/sidequesters addresses below. -->
+<link rel="canonical" href="https://paulojuri.com/sidequesters/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Sidequesters: group weekends abroad, from Belgium">
+<meta property="og:description" content="The next trip is Malta on carnival weekend, 4–7 February 2027. 20 spots, €450 with flights from Charleroi.">
+<meta property="og:url" content="https://paulojuri.com/sidequesters/">
+<meta property="og:image" content="https://paulojuri.com/sidequesters/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="/sidequesters/assets/logo/sidequesters-mark-small-red.svg">
+<style>
+/* Layout: the site is a travel document. Full-width colour bands stacked like boarding passes,
+   joined by perforated tear lines; stamps are the only ornament; copy is left-aligned. */
+@font-face{font-family:"Unbounded";font-weight:700;font-display:swap;src:url("/sidequesters/assets/fonts/unbounded-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"Unbounded";font-weight:800;font-display:swap;src:url("/sidequesters/assets/fonts/unbounded-latin-800-normal.woff2") format("woff2")}
+@font-face{font-family:"Onest";font-weight:400;font-display:swap;src:url("/sidequesters/assets/fonts/onest-latin-400-normal.woff2") format("woff2")}
+@font-face{font-family:"Onest";font-weight:600;font-display:swap;src:url("/sidequesters/assets/fonts/onest-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Onest";font-weight:700;font-display:swap;src:url("/sidequesters/assets/fonts/onest-latin-700-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:500;font-display:swap;src:url("/sidequesters/assets/fonts/jetbrains-mono-latin-500-normal.woff2") format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:600;font-display:swap;src:url("/sidequesters/assets/fonts/jetbrains-mono-latin-600-normal.woff2") format("woff2")}
+@font-face{font-family:"Big Shoulders Stencil";font-weight:800;font-display:swap;src:url("/sidequesters/assets/fonts/big-shoulders-stencil-latin-800-normal.woff2") format("woff2")}
+
+:root{
+  /* colour: brand cobalt, ink and stamp red, plus three carnival brights */
+  --cobalt:#1238B0;
+  --ink:#0B1B3A;
+  --red:#D7263D;
+  --sun:#FFD23F;
+  --pink:#FF5FA2;
+  --lagoon:#11C5B4;
+  --paper:#FFFFFF;
+  --mist:#EEF2FB;
+  --ink-soft:#46526B;
+  --rule:#C5CFE8;
+  /* type */
+  --display:"Unbounded","Arial Black","Segoe UI",system-ui,sans-serif;
+  --body:"Onest","Segoe UI",system-ui,-apple-system,sans-serif;
+  --mono:"JetBrains Mono",ui-monospace,"SFMono-Regular",Menlo,monospace;
+  --stencil:"Big Shoulders Stencil","Impact","Arial Narrow",sans-serif;
+  --fs-hero:clamp(2.05rem,4.5vw,3.55rem);
+  --fs-h2:clamp(1.7rem,3.7vw,2.9rem);
+  --fs-h3:clamp(1.05rem,1.6vw,1.25rem);
+  --fs-body:1.0625rem;
+  --fs-small:.9375rem;
+  /* space */
+  --gap:clamp(1rem,2.2vw,1.75rem);
+  --band-y:clamp(3.25rem,7vw,6rem);
+  --hard:5px 5px 0 var(--ink);
+  color-scheme:light;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:6.5rem}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:var(--fs-body);line-height:1.55;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:30;background:var(--paper)}
+img{display:block;max-width:100%;height:auto}
+[hidden]{display:none!important}
+h1,h2,h3,p,ul,ol,dl,dd,figure{margin:0}
+ul,ol{padding:0;list-style:none}
+h1,h2,h3{font-family:var(--display);text-wrap:balance}
+h1{font-size:var(--fs-hero);font-weight:800;line-height:1.04;letter-spacing:-.02em}
+h2{font-size:var(--fs-h2);font-weight:800;line-height:1.08;letter-spacing:-.02em}
+h3{font-size:var(--fs-h3);font-weight:700;line-height:1.25}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--ink);outline-offset:3px;border-radius:4px}
+.on-dark :focus-visible{outline-color:var(--sun)}
+.mono{font-family:var(--mono);font-weight:500;font-size:.875rem;letter-spacing:.01em}
+.num{font-variant-numeric:tabular-nums}
+.vh{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.skip{position:absolute;left:1rem;top:-4rem;z-index:50;background:var(--ink);color:var(--paper);padding:.6rem 1rem;border-radius:6px}
+.skip:focus{top:calc(env(safe-area-inset-top,0px) + .5rem)}
+svg.i{width:1.15em;height:1.15em;flex:none;fill:none;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+svg.i--plane{fill:currentColor;stroke-width:1;transform:rotate(45deg)}
+
+.wrap{max-width:70rem;margin-inline:auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+@media (min-width:48em){.wrap{padding-left:max(32px,env(safe-area-inset-left,0px));padding-right:max(32px,env(safe-area-inset-right,0px))}}
+
+/* bands and tear lines */
+.band{position:relative;padding-block:var(--band-y);background:var(--bg,var(--paper));color:var(--fg,var(--ink))}
+.band--tear::before{content:"";position:absolute;inset:0 0 auto;border-top:3px dashed var(--seam,var(--ink));opacity:.55}
+.band--tear::after{content:"";position:absolute;left:0;right:0;top:-15px;height:30px;pointer-events:none;
+  background:radial-gradient(circle 15px at left center,var(--prev,var(--paper)) 97%,transparent) left/51% 100% no-repeat,
+             radial-gradient(circle 15px at right center,var(--prev,var(--paper)) 97%,transparent) right/51% 100% no-repeat}
+.b-cobalt{--bg:var(--cobalt);--fg:var(--paper);--seam:var(--paper)}
+.b-sun{--bg:var(--sun)}
+.b-pink{--bg:var(--pink)}
+.b-lagoon{--bg:var(--lagoon)}
+.b-mist{--bg:var(--mist);--seam:var(--cobalt)}
+.b-ink{--bg:var(--ink);--fg:var(--paper);--seam:var(--paper)}
+.b-red{--bg:var(--red);--fg:var(--paper);--seam:var(--paper)}
+.b-paper{--seam:var(--cobalt)}
+.stack{display:flex;flex-direction:column;gap:var(--gap)}
+.stack--tight{gap:.6rem}
+.head{display:flex;flex-direction:column;gap:.9rem;max-width:44rem;margin-bottom:clamp(1.75rem,4vw,3rem)}
+.lede{font-size:clamp(1.0625rem,1.5vw,1.25rem);line-height:1.5;max-width:38rem}
+.note{font-size:var(--fs-small);color:var(--ink-soft);max-width:44rem}
+.on-dark .note{color:inherit;opacity:.9}
+
+/* stamps and buttons */
+.stamp{display:inline-block;font-family:var(--stencil);font-weight:800;text-transform:uppercase;letter-spacing:.05em;line-height:1;
+  padding:.42em .7em .36em;border:.14em solid currentColor;border-radius:.4em;outline:.06em solid currentColor;outline-offset:-.3em;transform:rotate(var(--tilt,-4deg));white-space:nowrap}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:.55rem;min-height:3.1rem;padding:.6rem 1.3rem;border:2.5px solid var(--ink);border-radius:10px;
+  background:var(--btn,var(--paper));color:var(--btn-fg,var(--ink));font:700 1rem/1.2 var(--body);text-decoration:none;cursor:pointer;box-shadow:var(--hard);transition:transform .12s,box-shadow .12s}
+.btn:hover{transform:translate(2px,2px);box-shadow:3px 3px 0 var(--ink)}
+.btn:active{transform:translate(5px,5px);box-shadow:0 0 0 var(--ink)}
+.btn--sun{--btn:var(--sun)}
+.btn--red{--btn:var(--red);--btn-fg:var(--paper)}
+.btn--cobalt{--btn:var(--cobalt);--btn-fg:var(--paper)}
+.btn--pink{--btn:var(--pink)}
+.btn--sm{min-height:2.75rem;padding:.4rem 1rem;font-size:.9375rem;box-shadow:3px 3px 0 var(--ink)}
+.btn--plain{box-shadow:none;border-width:2px}
+.btn--plain:hover,.btn--plain:active{transform:none;box-shadow:none;background:var(--mist)}
+.btn[aria-disabled="true"]{--btn:var(--mist);--btn-fg:var(--ink-soft);box-shadow:none;pointer-events:none}
+.cta-row{display:flex;flex-wrap:wrap;gap:1rem;align-items:center}
+.copy{display:inline-flex;align-items:center;gap:.4rem;min-height:2.75rem;padding:.3rem .75rem;border:2px solid currentColor;border-radius:8px;background:transparent;color:inherit;font:600 .875rem/1 var(--body);cursor:pointer}
+.copy:hover{background:var(--ink);color:var(--paper);border-color:var(--ink)}
+.on-dark .copy:hover{background:var(--paper);color:var(--ink);border-color:var(--paper)}
+
+/* header */
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--paper);border-bottom:2.5px solid var(--ink)}
+.top__in{display:flex;align-items:center;gap:1.25rem;min-height:4rem}
+.top__logo{flex:none;display:block}
+.top__logo img{width:9.6rem;height:auto}
+.top nav{display:none;gap:1.4rem;margin-left:auto;font-weight:600;font-size:.9375rem}
+.top nav a{text-decoration:none;padding:.5rem 0;border-bottom:3px solid transparent}
+.top nav a:hover{border-color:var(--red)}
+.top .btn{margin-left:auto}
+@media (min-width:56em){.top nav{display:flex}.top .btn{margin-left:0}}
+.route{display:flex;align-items:center;gap:.6rem;padding-block:.3rem;background:var(--ink);color:var(--paper);font:500 .6875rem/1 var(--mono);letter-spacing:.06em}
+.route__in{display:flex;align-items:center;gap:.6rem;width:100%}
+.route__line{position:relative;flex:1;height:1rem;--p:0}
+.route__line::before{content:"";position:absolute;left:0;right:0;top:50%;border-top:1.5px dashed rgba(255,255,255,.55)}
+.route__line::after{content:"";position:absolute;left:0;top:50%;width:calc(var(--p)*100%);border-top:1.5px solid var(--sun)}
+.route__plane{position:absolute;top:50%;left:calc(var(--p)*(100% - 1rem));width:1rem;height:1rem;margin-top:-.5rem;color:var(--sun)}
+.route__plane svg{display:block;width:1rem;height:1rem;fill:currentColor;transform:rotate(45deg)}
+
+/* hero */
+.hero{padding-block:clamp(2.5rem,6vw,4.5rem) clamp(2rem,4vw,3rem);overflow:hidden}
+.hero__grid{display:grid;gap:clamp(2rem,5vw,4rem);align-items:center}
+@media (min-width:56em){.hero__grid{grid-template-columns:minmax(0,1.25fr) minmax(0,.75fr)}}
+.hero__copy{display:flex;flex-direction:column;gap:1.5rem;min-width:0}
+.hero .routeline{display:flex;align-items:center;gap:.75rem;max-width:30rem}
+.hero .routeline i{flex:1;border-top:1.5px dashed currentColor;opacity:.7}
+.hero__art{position:relative;justify-self:center;width:min(76%,22rem);margin-block:.75rem 4rem}
+.photo{background:var(--paper);padding:.6rem .6rem 0;border:2.5px solid var(--ink);border-radius:6px;box-shadow:8px 8px 0 var(--ink);transform:rotate(var(--tilt,2.5deg));color:var(--ink)}
+.photo img{width:100%;border-radius:2px;border:2px solid var(--ink)}
+.photo figcaption{padding:.55rem .2rem .6rem;font:600 .8125rem/1.3 var(--mono)}
+.hero__art figcaption{text-align:right}
+.hero__logo{position:absolute;left:-9%;bottom:-3.7rem;width:66%;filter:drop-shadow(0 0 0 transparent);animation:thunk .55s cubic-bezier(.2,1.4,.4,1) .35s backwards}
+.hero__logo-bg{background:var(--red);padding:.5rem .7rem;border:2.5px solid var(--ink);border-radius:8px;box-shadow:5px 5px 0 var(--ink);transform:rotate(-3deg)}
+.hero__tag{position:absolute;right:-6%;top:-5%;font-size:1.5rem;color:var(--ink);background:var(--sun);--tilt:7deg;box-shadow:4px 4px 0 var(--ink)}
+@keyframes thunk{from{transform:scale(1.9) rotate(-14deg);opacity:0}}
+.board{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:clamp(2rem,4vw,3rem);background:var(--ink);border:2.5px solid var(--ink);border-radius:10px;box-shadow:6px 6px 0 var(--sun);overflow:hidden}
+@media (min-width:56em){.board{grid-template-columns:1fr 1.15fr .8fr 1.5fr}}
+.board > div{display:flex;flex-direction:column;gap:.35rem;padding:1rem 1.1rem;border:1px solid rgba(255,255,255,.14);min-width:0}
+.board dt{font:500 .75rem/1.2 var(--mono);color:#B4C0DF}
+.board dd{font:600 clamp(1rem,1.9vw,1.3rem)/1.2 var(--mono);color:var(--sun);font-variant-numeric:tabular-nums}
+.board dd small{font-size:.7em;color:var(--paper);font-weight:500}
+
+/* ticker */
+.ticker{--bg:var(--sun);padding-block:.85rem;overflow:hidden;border-block:2.5px solid var(--ink)}
+.ticker__track{display:flex;width:max-content;animation:slide 38s linear infinite}
+.ticker:hover .ticker__track{animation-play-state:paused}
+.ticker ul{display:flex;flex:none}
+.ticker li{display:flex;align-items:center;gap:1.4rem;padding-right:1.4rem;font:800 1.35rem/1 var(--stencil);letter-spacing:.05em;text-transform:uppercase;white-space:nowrap}
+.ticker li::after{content:"";width:.7rem;height:.7rem;background:var(--red);border-radius:50%}
+@keyframes slide{to{transform:translateX(-50%)}}
+
+/* how it works */
+.how{display:grid;gap:clamp(2rem,5vw,4rem);align-items:center}
+@media (min-width:56em){.how{grid-template-columns:minmax(0,.7fr) minmax(0,1.3fr)}}
+.how__art{justify-self:center;width:min(100%,20rem);--tilt:-3deg}
+.steps{display:grid;gap:1rem;counter-reset:step}
+.steps li{counter-increment:step;display:grid;grid-template-columns:auto 1fr;gap:.25rem 1.1rem;align-items:start;padding:1.1rem 1.2rem;border:2.5px solid var(--ink);border-radius:10px;background:var(--chip,var(--mist))}
+.steps li::before{content:counter(step);grid-row:span 2;display:grid;place-items:center;width:2.6rem;height:2.6rem;border-radius:50%;background:var(--ink);color:var(--paper);font:800 1.1rem/1 var(--display)}
+.steps p{grid-column:2}
+.steps li:nth-child(1){--chip:var(--pink)}
+.steps li:nth-child(2){--chip:var(--sun)}
+.steps li:nth-child(3){--chip:var(--lagoon)}
+
+/* Malta: boarding pass */
+.malta__grid{display:grid;gap:clamp(2rem,4vw,3rem);align-items:start}
+@media (min-width:60em){.malta__grid{grid-template-columns:minmax(0,1fr) minmax(0,1.05fr)}}
+.malta__tag{font-size:clamp(1.3rem,2.4vw,1.8rem);align-self:flex-start;background:var(--paper);color:var(--red);--tilt:-3deg}
+.pass{background:var(--paper);border:2.5px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink);overflow:hidden;min-width:0}
+.pass__route{display:flex;align-items:center;gap:.75rem;padding:.9rem 1.25rem;background:var(--cobalt);color:var(--paper)}
+.pass__route i{flex:1;border-top:1.5px dashed var(--mist)}
+.pass__fields{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.25rem 1rem;padding:1.4rem 1.25rem}
+.field{display:flex;flex-direction:column;gap:.1rem;min-width:0}
+.field span{font-size:.875rem;color:var(--ink-soft)}
+.field b{font-size:clamp(1.05rem,2vw,1.3rem);line-height:1.25}
+.pass__stub{position:relative;display:grid;gap:1.1rem;padding:1.5rem 1.25rem 1.4rem;background:var(--mist);border-top:2.5px dashed var(--cobalt)}
+.pass__stub::before,.pass__stub::after{content:"";position:absolute;top:-13px;width:24px;height:24px;border-radius:50%;background:var(--pink);border:2.5px solid var(--ink)}
+.pass__stub::before{left:-13px}.pass__stub::after{right:-13px}
+.seats{display:grid;grid-template-columns:repeat(10,minmax(0,1fr));gap:.35rem;max-width:26rem}
+.seat{aspect-ratio:1;border:2px solid var(--ink);border-radius:5px 5px 2px 2px;background:var(--lagoon)}
+.seat--taken{background:var(--ink);opacity:.9}
+.seats__key{display:flex;flex-wrap:wrap;gap:.4rem 1.2rem;font-size:.875rem;color:var(--ink-soft)}
+.seats__key b{color:var(--ink);font-size:1.0625rem}
+
+/* included + postcards */
+.cols{display:grid;gap:clamp(2rem,5vw,4rem);align-items:start}
+@media (min-width:56em){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.inc{width:100%;border-collapse:collapse}
+.inc th{text-align:left;font-weight:700;padding:.7rem .75rem .7rem 0;border-bottom:2.5px solid var(--ink);vertical-align:bottom}
+.inc td{padding:.75rem .75rem .75rem 0;border-bottom:1.5px solid var(--rule);vertical-align:top}
+.inc td:first-child{font-weight:600}
+.inc .tick{display:inline-flex;align-items:flex-start;gap:.55rem}
+.inc .tick svg{margin-top:.2em;color:var(--cobalt)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(.6rem,2vw,1.25rem);align-items:start}
+.cards .photo{box-shadow:5px 5px 0 var(--ink);padding:.4rem .4rem 0}
+.cards .photo figcaption{font-size:.75rem;padding:.45rem .1rem .5rem}
+.cards .photo:nth-child(1){--tilt:-3deg}
+.cards .photo:nth-child(2){--tilt:2deg;margin-top:1.5rem}
+.cards .photo:nth-child(3){--tilt:-1.5deg}
+
+/* itinerary tabs */
+.tabs{display:flex;gap:.6rem;overflow-x:auto;padding:4px 4px 10px;margin:-4px -4px 0;scrollbar-width:thin}
+.tab{flex:none;display:flex;flex-direction:column;align-items:flex-start;gap:.1rem;min-width:7.2rem;min-height:3.4rem;padding:.6rem 1rem;border:2.5px solid var(--ink);border-radius:10px;background:var(--paper);color:var(--ink);font:700 1rem/1.2 var(--body);cursor:pointer;text-align:left}
+.tab small{font:500 .75rem/1.2 var(--mono);color:var(--ink-soft)}
+.tab[aria-selected="true"]{background:var(--cobalt);color:var(--paper);box-shadow:4px 4px 0 var(--ink)}
+.tab[aria-selected="true"] small{color:var(--mist)}
+.day{display:grid;gap:clamp(1.5rem,4vw,3rem);align-items:start;margin-top:1.25rem;padding:clamp(1.25rem,3vw,2rem);background:var(--paper);border:2.5px solid var(--ink);border-radius:14px}
+@media (min-width:52em){.day{grid-template-columns:minmax(0,1.5fr) minmax(0,.7fr)}}
+.day__list{display:grid;gap:.85rem;margin-top:1.1rem}
+.day__list li{display:grid;grid-template-columns:auto 1fr;gap:.8rem;align-items:start}
+.day__list li::before{content:"";width:.7rem;height:.7rem;margin-top:.45em;border-radius:50%;background:var(--dot,var(--pink));border:2px solid var(--ink)}
+.day__list li:nth-child(4n+2){--dot:var(--sun)}
+.day__list li:nth-child(4n+3){--dot:var(--lagoon)}
+.day__list li:nth-child(4n+4){--dot:var(--red)}
+.day__art{justify-self:center;width:min(100%,15rem);border:2.5px solid var(--ink);border-radius:6px;transform:rotate(2deg);box-shadow:5px 5px 0 var(--ink);background:#F3EEE2}
+.day__art img{width:100%;border-radius:3px}
+
+/* booking */
+.book__grid{display:grid;gap:clamp(2rem,4vw,3rem);align-items:start}
+@media (min-width:60em){.book__grid{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.book h2{display:flex;flex-wrap:wrap;align-items:center;gap:.6rem 1rem}
+.book h2 .stamp{font-size:.82em;color:var(--red);background:var(--paper);--tilt:-2.5deg}
+.clock{display:flex;flex-wrap:wrap;gap:.5rem;align-items:flex-end}
+.clock div{display:flex;flex-direction:column;align-items:center;gap:.35rem;min-width:4.2rem;padding:.7rem .5rem .55rem;background:var(--ink);color:var(--sun);border-radius:8px}
+.clock b{font:600 clamp(1.5rem,3.4vw,2.1rem)/1 var(--mono);font-variant-numeric:tabular-nums}
+.clock span{font:500 .6875rem/1 var(--mono);color:var(--paper)}
+.ledger{background:var(--paper);border:2.5px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink);padding:.4rem 1.25rem 1.25rem;min-width:0}
+.ledger__row{display:grid;grid-template-columns:5.6rem minmax(0,1fr) auto;gap:.5rem .9rem;align-items:center;padding:.8rem 0;border-bottom:1.5px solid var(--rule)}
+.ledger__row > span{color:var(--ink-soft);font-size:.9375rem}
+.ledger__row b{font-weight:600;overflow-wrap:anywhere}
+.ledger__row .mono{font-size:1.0625rem;font-weight:600}
+.ledger__foot{padding-top:1rem;font-size:var(--fs-small)}
+.todo{display:grid;gap:1rem;counter-reset:todo}
+.todo > li{counter-increment:todo;display:grid;grid-template-columns:auto 1fr;gap:.9rem;align-items:start}
+.todo > li::before{content:counter(todo);display:grid;place-items:center;width:2.2rem;height:2.2rem;border-radius:50%;background:var(--ink);color:var(--sun);font:800 .95rem/1 var(--display)}
+.todo .stack{gap:.7rem;align-items:flex-start;min-width:0}
+.link-plain{font-weight:600;text-underline-offset:.2em;overflow-wrap:anywhere}
+
+/* side quests */
+.quest{display:grid;gap:clamp(2rem,4vw,3rem);align-items:center}
+@media (min-width:56em){.quest{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.qcard{position:relative;display:flex;flex-direction:column;gap:1.1rem;min-height:12.5rem;padding:1.5rem 1.4rem 1.3rem;background:var(--paper);border:2.5px solid var(--ink);border-radius:16px;box-shadow:8px 8px 0 var(--ink);transform:rotate(-1.5deg)}
+.qcard.is-new{animation:deal .45s cubic-bezier(.2,1.3,.4,1)}
+@keyframes deal{from{transform:translateY(-28px) rotate(9deg) scale(.92);opacity:.2}}
+.qcard__top{display:flex;justify-content:space-between;align-items:center;gap:1rem}
+.qcard__day{padding:.3rem .65rem;border-radius:99px;background:var(--pink);border:2px solid var(--ink);font:600 .8125rem/1 var(--mono)}
+.qcard__n{font:500 .8125rem/1 var(--mono);color:var(--ink-soft)}
+.qcard__text{font:800 clamp(1.4rem,3vw,2.1rem)/1.15 var(--display);letter-spacing:-.01em;text-wrap:balance}
+.qcard__why{margin-top:auto;color:var(--ink-soft);font-size:var(--fs-small)}
+.qlog{display:flex;flex-wrap:wrap;gap:.4rem;margin-top:.3rem}
+.qlog li{width:1.5rem;height:1.5rem;border-radius:50%;border:2px solid var(--ink);background:transparent}
+.qlog li.on{background:var(--sun)}
+
+/* checklist + rules */
+.check{display:grid;gap:.6rem}
+.check label{display:grid;grid-template-columns:auto 1fr;gap:.85rem;align-items:start;padding:.8rem 1rem;border:2px solid var(--ink);border-radius:10px;background:var(--paper);cursor:pointer}
+.check input{appearance:none;-webkit-appearance:none;width:1.5rem;height:1.5rem;margin:.05rem 0 0;border:2.5px solid var(--ink);border-radius:6px;background:var(--paper);display:grid;place-items:center;cursor:pointer}
+.check input:checked{background:var(--lagoon)}
+.check input:checked::after{content:"";width:.42rem;height:.78rem;border:solid var(--ink);border-width:0 3px 3px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.check label:has(input:checked){background:var(--mist)}
+.check label:has(input:checked) span{text-decoration:line-through;text-decoration-thickness:2px;color:var(--ink-soft)}
+.rules{display:grid;gap:.8rem}
+.rules li{padding-left:1.4rem;position:relative}
+.rules li::before{content:"";position:absolute;left:0;top:.55em;width:.6rem;height:.6rem;background:var(--red);border-radius:50%}
+.rules li:last-child::before{background:var(--sun);border:2px solid var(--ink);top:.45em}
+
+/* materials */
+.kit{display:grid;gap:clamp(2rem,4vw,3rem);align-items:start}
+@media (min-width:60em){.kit{grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr)}}
+.kit__list{display:grid;gap:.9rem;align-content:start}
+.kit__list .btn{justify-content:flex-start;width:100%}
+.rail{display:flex;gap:1rem;overflow-x:auto;scroll-snap-type:x mandatory;padding:6px 6px 14px;scrollbar-color:var(--sun) transparent}
+.rail a{flex:none;width:min(62vw,15.5rem);scroll-snap-align:start;border:2.5px solid var(--paper);border-radius:8px;overflow:hidden;background:var(--paper)}
+.rail img{width:100%}
+.rail__nav{display:flex;gap:.6rem;align-items:center;margin-top:.4rem}
+.rail__nav button{display:grid;place-items:center;width:2.9rem;height:2.9rem;border:2px solid var(--paper);border-radius:50%;background:transparent;color:var(--paper);cursor:pointer}
+.rail__nav button:hover{background:var(--sun);color:var(--ink);border-color:var(--sun)}
+.kit__rail{min-width:0}
+
+/* Albania */
+.alb{display:grid;gap:clamp(2rem,5vw,4rem);align-items:start}
+@media (min-width:60em){.alb{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}}
+.alb__stamps{display:flex;flex-wrap:wrap;gap:1.2rem 1.6rem;align-items:center;margin-top:.5rem}
+.alb__stamps .stamp{font-size:clamp(1.25rem,2.6vw,1.9rem)}
+.alb__stamps .stamp:nth-child(2){--tilt:3deg;color:var(--sun)}
+.alb__stamps .stamp:nth-child(3){--tilt:-7deg}
+.log{display:grid;gap:0;background:var(--paper);color:var(--ink);border:2.5px solid var(--ink);border-radius:14px;box-shadow:8px 8px 0 var(--ink);overflow:hidden}
+.log > li{display:grid;grid-template-columns:5.2rem minmax(0,1fr);gap:1rem;padding:1.1rem 1.25rem;border-bottom:1.5px solid var(--rule)}
+.log > li:last-child{border-bottom:0}
+.log b{font:700 .9375rem/1.3 var(--display)}
+.log small{display:block;font:500 .75rem/1.3 var(--mono);color:var(--ink-soft);margin-top:.2rem}
+
+/* quest log */
+.quests3{display:grid;gap:1rem}
+@media (min-width:52em){.quests3{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.q3{display:flex;flex-direction:column;gap:.7rem;padding:1.3rem 1.25rem;border:2.5px solid var(--ink);border-radius:14px;background:var(--chip);min-width:0}
+.q3 .mono{font-weight:600}
+.q3 h3{font-size:1.35rem}
+.q3 .stamp{align-self:flex-start;font-size:1.15rem;margin-top:auto;background:var(--paper)}
+.q3--done{--chip:var(--mist)}.q3--done .stamp{color:var(--red)}
+.q3--now{--chip:var(--pink)}.q3--now .stamp{color:var(--cobalt);--tilt:3deg}
+.q3--next{--chip:var(--paper);border-style:dashed}.q3--next .stamp{color:var(--ink-soft);--tilt:-2deg}
+
+/* faq */
+.faq{display:grid;gap:.7rem;max-width:48rem}
+.faq details{border:2.5px solid var(--ink);border-radius:12px;background:var(--paper)}
+.faq summary{display:flex;justify-content:space-between;align-items:center;gap:1rem;padding:1rem 1.2rem;font-weight:700;cursor:pointer;list-style:none;min-height:3.4rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";flex:none;display:grid;place-items:center;width:1.9rem;height:1.9rem;border-radius:50%;background:var(--sun);border:2px solid var(--ink);font:700 1.2rem/1 var(--mono)}
+.faq details[open] summary::after{content:"\2212";background:var(--pink)}
+.faq details p{padding:0 1.2rem 1.1rem;max-width:42rem}
+
+/* footer */
+.foot{padding-block:clamp(2.5rem,6vw,4rem) calc(clamp(2.5rem,6vw,4rem) + var(--dock,0px))}
+.foot__grid{display:grid;gap:2rem;align-items:start}
+@media (min-width:52em){.foot__grid{grid-template-columns:minmax(0,1.2fr) minmax(0,1fr)}}
+.foot__logo{width:min(100%,17rem)}
+.foot__tag{font:800 clamp(1.4rem,3vw,2rem)/1.1 var(--display);letter-spacing:-.02em}
+.contact{display:grid;gap:.8rem}
+.contact__row{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1rem}
+.contact__row a{font-weight:600;font-size:1.125rem;text-underline-offset:.2em;overflow-wrap:anywhere}
+.foot small{display:block;margin-top:2rem;font-size:.875rem;opacity:.85}
+
+/* mobile dock */
+.dock{position:fixed;left:0;right:0;bottom:0;z-index:25;display:flex;align-items:center;justify-content:space-between;gap:.75rem;
+  padding:.6rem max(16px,env(safe-area-inset-right,0px)) calc(.6rem + env(safe-area-inset-bottom,0px)) max(16px,env(safe-area-inset-left,0px));
+  background:var(--ink);color:var(--paper);border-top:2.5px solid var(--sun)}
+.dock p{font-size:.875rem;line-height:1.25}
+.dock b{color:var(--sun)}
+.dock .btn{box-shadow:none;border-color:var(--sun)}
+@media (max-width:55.99em){:root{--dock:4.5rem}}
+@media (min-width:56em){.dock{display:none}}
+.toast{position:fixed;left:50%;bottom:calc(var(--dock,0px) + 1.25rem + env(safe-area-inset-bottom,0px));z-index:40;transform:translateX(-50%);padding:.7rem 1.1rem;border-radius:99px;background:var(--ink);color:var(--paper);border:2px solid var(--sun);font-weight:600;font-size:.9375rem;white-space:nowrap}
+
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .ticker__track{animation:none}
+  .hero__logo,.qcard.is-new{animation:none}
+  .btn{transition:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-plane" viewBox="0 0 24 24"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M4 12.5 9.5 18 20 6.5"/></symbol>
+  <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></symbol>
+  <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 4v12M6.5 11 12 16.5 17.5 11M5 20h14"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24"><rect x="4" y="5" width="16" height="15" rx="2"/><path d="M4 10h16M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-dice" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8.5 8.5h.01M15.5 8.5h.01M12 12h.01M8.5 15.5h.01M15.5 15.5h.01"/></symbol>
+  <symbol id="i-link" viewBox="0 0 24 24"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></symbol>
+</svg>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top__in">
+    <a class="top__logo" href="#top"><img src="/sidequesters/assets/logo/sidequesters-stamp-level-red.svg" alt="Sidequesters, back to top" width="154" height="37"></a>
+    <nav aria-label="Sections">
+      <a href="#malta">Malta 2027</a>
+      <a href="#book">Book</a>
+      <a href="#quests">Side quests</a>
+      <a href="#albania">Albania</a>
+      <a href="#faq">Questions</a>
+    </nav>
+    <a class="btn btn--red btn--sm" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up</a>
+  </div>
+  <div class="route" aria-hidden="true">
+    <div class="wrap route__in">
+      <span>CRL</span>
+      <span class="route__line" id="routeLine"><span class="route__plane"><svg viewBox="0 0 24 24"><use href="#i-plane"/></svg></span></span>
+      <span>MLA</span>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+
+<section class="band b-cobalt hero on-dark" id="top">
+  <div class="wrap">
+    <div class="hero__grid">
+      <div class="hero__copy">
+        <p class="mono routeline"><span>CRL Charleroi</span><i></i><svg class="i i--plane" aria-hidden="true"><use href="#i-plane"/></svg><i></i><span>somewhere good</span></p>
+        <h1>Group weekends abroad. We plan it, you show up.</h1>
+        <p class="lede">Sidequesters runs short group trips from Belgium. We book the flights and the house and plan the days. The next one is Malta, on carnival weekend.</p>
+        <div class="cta-row">
+          <a class="btn btn--sun" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up for Malta</a>
+          <a class="btn btn--cobalt" href="#malta" style="border-color:var(--paper);box-shadow:5px 5px 0 var(--paper)">See the trip</a>
+        </div>
+      </div>
+      <div class="hero__art">
+        <figure class="photo">
+          <img src="/sidequesters/assets/img/malta-carnival-car.webp" alt="Clay model of a small yellow car with a giant grinning carnival jester head strapped to its roof, confetti trailing behind" width="900" height="1127" fetchpriority="high">
+          <figcaption>Malta carnival, 4–7 Feb 2027</figcaption>
+        </figure>
+        <span class="stamp hero__tag">Now boarding</span>
+        <div class="hero__logo"><div class="hero__logo-bg"><img src="/sidequesters/assets/logo/sidequesters-stamp-level-white.svg" alt="" width="260" height="63"></div></div>
+      </div>
+    </div>
+    <dl class="board" aria-label="Next departure">
+      <div><dt>Next departure</dt><dd>MLA Malta</dd></div>
+      <div><dt>Dates</dt><dd>Thu 4 – Sun 7 Feb 2027</dd></div>
+      <div><dt>Spots left</dt><dd><span data-spots-left>13</span> <small>of <span data-spots-total>20</span></small></dd></div>
+      <div><dt data-cd-label>Sign-up closes in</dt><dd class="num" data-cd-inline>31 December 2026</dd></div>
+    </dl>
+  </div>
+</section>
+
+<div class="band ticker" aria-hidden="true">
+  <div class="ticker__track">
+    <ul><li>Malta, 4–7 February 2027</li><li>20 spots</li><li>€450 per person</li><li>Flights from Charleroi</li><li>Carnival weekend</li><li>Sign-up closes 31 December</li><li>Go live a little</li></ul>
+    <ul><li>Malta, 4–7 February 2027</li><li>20 spots</li><li>€450 per person</li><li>Flights from Charleroi</li><li>Carnival weekend</li><li>Sign-up closes 31 December</li><li>Go live a little</li></ul>
+  </div>
+</div>
+
+<section class="band b-paper" id="how">
+  <div class="wrap how">
+    <figure class="photo how__art">
+      <img src="/sidequesters/assets/img/packed-car.webp" alt="Clay model of a small yellow car packed for a trip, suitcases and a carnival mask tied to the roof and groceries in the open boot" width="800" height="1001" loading="lazy">
+      <figcaption>Everything packed but your bag</figcaption>
+    </figure>
+    <div>
+      <div class="head">
+        <h2>How a Sidequesters trip works</h2>
+        <p class="lede">You pay one price and stay in one house with the whole group. We see the sights by day and go out at night.</p>
+      </div>
+      <ol class="steps">
+        <li><h3>Sign up</h3><p>Fill in the form for the trip you want. Spots go first come, first served.</p></li>
+        <li><h3>Pay by bank transfer</h3><p>One fixed price. For Malta it covers the flights, the stay, airport transfers and welcome drinks.</p></li>
+        <li><h3>Meet us at Charleroi</h3><p>Bring your ID and a cabin bag. Everything else is booked.</p></li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section class="band b-pink band--tear" id="malta" style="--prev:var(--paper)">
+  <div class="wrap malta__grid">
+    <div class="stack">
+      <span class="stamp malta__tag">Carnival weekend</span>
+      <h2>Malta, 4–7 February 2027</h2>
+      <p class="lede">Flights from Charleroi, the stay, airport transfers and welcome drinks are in the price. The trip falls on Malta's carnival weekend, and on Saturday we go to the parade in Valletta.</p>
+      <div class="cta-row">
+        <a class="btn btn--sun" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up for Malta</a>
+        <a class="btn" href="#book">How to pay</a>
+      </div>
+    </div>
+    <div class="pass">
+      <div class="pass__route mono"><span><b>CRL</b> Charleroi</span><i></i><svg class="i i--plane" aria-hidden="true"><use href="#i-plane"/></svg><i></i><span><b>MLA</b> Malta</span></div>
+      <div class="pass__fields">
+        <div class="field"><span>Dates</span><b>Thu 4 – Sun 7 Feb 2027</b><span>3 nights</span></div>
+        <div class="field"><span>Group</span><b>20 spots</b><span>18+</span></div>
+        <div class="field"><span>Price</span><b>€450</b><span>per person</span></div>
+        <div class="field"><span>Deadline</span><b>31 December 2026</b><span>sign-up and payment</span></div>
+      </div>
+      <div class="pass__stub">
+        <div class="seats" id="seats" role="img" aria-label="Seat map: 13 of 20 spots left"></div>
+        <p class="seats__key"><span><b><span data-spots-left>13</span> of <span data-spots-total>20</span></b> spots left</span><span>counted on <span data-spots-asof>20 December</span></span></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band b-paper band--tear" style="--prev:var(--pink)">
+  <div class="wrap cols" style="align-items:center">
+    <div>
+      <div class="head"><h2>What €450 covers</h2></div>
+      <table class="inc">
+        <thead><tr><th scope="col">Included</th><th scope="col">Not included</th></tr></thead>
+        <tbody>
+          <tr><td><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Return flight Charleroi – Malta, 10&nbsp;kg bag</span></td><td>Check-in luggage</td></tr>
+          <tr><td><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>3 nights at accommodation</span></td><td>Meals, drinks, and activities</td></tr>
+          <tr><td><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Airport transfers in Malta</span></td><td></td></tr>
+          <tr><td><span class="tick"><svg class="i" aria-hidden="true"><use href="#i-check"/></svg>Welcome drinks</span></td><td></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="cards">
+      <figure class="photo"><img src="/sidequesters/assets/img/malta-parade.webp" alt="Clay model of the yellow car stuck between two carnival floats, a sun and a fish, with confetti falling" width="700" height="876" loading="lazy"><figcaption>Sat: the parade</figcaption></figure>
+      <figure class="photo"><img src="/sidequesters/assets/img/malta-mdina.webp" alt="Clay model of the walled city of Mdina on a hill, with the yellow car carrying a giant pastizz" width="700" height="876" loading="lazy"><figcaption>Mdina and pastizzi</figcaption></figure>
+      <figure class="photo"><img src="/sidequesters/assets/img/malta-nights.webp" alt="Clay model of the yellow car parked outside a club door, a disco ball on its roof and two cocktails on the bonnet" width="700" height="876" loading="lazy"><figcaption>Paceville nights</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band b-mist band--tear" id="itinerary" style="--prev:var(--paper)">
+  <div class="wrap">
+    <div class="head">
+      <h2>Four days in Malta</h2>
+      <p class="lede">The plan for each day. Pick one.</p>
+    </div>
+    <div class="tabs" role="tablist" aria-label="Malta itinerary by day">
+      <button class="tab" role="tab" id="tab-thu" aria-controls="day-thu" aria-selected="true">Thu 4 Feb<small>Arrive</small></button>
+      <button class="tab" role="tab" id="tab-fri" aria-controls="day-fri" aria-selected="false" tabindex="-1">Fri 5 Feb<small>Valletta</small></button>
+      <button class="tab" role="tab" id="tab-sat" aria-controls="day-sat" aria-selected="false" tabindex="-1">Sat 6 Feb<small>Carnival</small></button>
+      <button class="tab" role="tab" id="tab-sun" aria-controls="day-sun" aria-selected="false" tabindex="-1">Sun 7 Feb<small>Home</small></button>
+    </div>
+    <div class="day" role="tabpanel" id="day-thu" aria-labelledby="tab-thu" tabindex="0">
+      <div>
+        <h3>Arrive, welcome dinner, Paceville warm-up</h3>
+        <ul class="day__list">
+          <li>Fly from Charleroi to Malta. We send the flight times as soon as they are fixed.</li>
+          <li>Transfer from the airport to the house, drop your bag, welcome drinks.</li>
+          <li>Welcome dinner on Spinola Bay.</li>
+          <li>A first look at Paceville. Hugo's Terrace, Nordic Bar and Thirsty Barber are on the list.</li>
+        </ul>
+      </div>
+      <figure class="day__art"><img src="/sidequesters/assets/img/stamp-nights.webp" alt="Engraved postage stamp of a crowd dancing under a disco ball" width="640" height="640" loading="lazy"></figure>
+    </div>
+    <div class="day" role="tabpanel" id="day-fri" aria-labelledby="tab-fri" tabindex="0" hidden>
+      <div>
+        <h3>Valletta by day, Paceville bar crawl</h3>
+        <ul class="day__list">
+          <li>Ferry from Sliema across the harbour to Valletta.</li>
+          <li>The noon gun at the Saluting Battery, watched from Upper Barrakka Gardens.</li>
+          <li>St John's Co-Cathedral, then lunch in Valletta.</li>
+          <li>Pre-drinks at the house, dinner, then the Paceville bar crawl.</li>
+        </ul>
+      </div>
+      <figure class="day__art"><img src="/sidequesters/assets/img/stamp-valletta.webp" alt="Engraving of a feathered carnival mask in front of the Valletta skyline" width="640" height="640" loading="lazy"></figure>
+    </div>
+    <div class="day" role="tabpanel" id="day-sat" aria-labelledby="tab-sat" tabindex="0" hidden>
+      <div>
+        <h3>Mdina, Valletta carnival parade, Strait Street</h3>
+        <ul class="day__list">
+          <li>Mdina, the walled Silent City, for the view from the walls and cake at Fontanella.</li>
+          <li>Pastizzi in Rabat, a short walk from the gate.</li>
+          <li>Valletta for the carnival parade. Costumes and masks are welcome.</li>
+          <li>Dinner in Valletta, then the bars of Strait Street.</li>
+        </ul>
+      </div>
+      <figure class="day__art"><img src="/sidequesters/assets/img/stamp-carnival.webp" alt="Engraved postage stamp of a laughing king on a carnival float rolling through a Maltese street" width="640" height="640" loading="lazy"></figure>
+    </div>
+    <div class="day" role="tabpanel" id="day-sun" aria-labelledby="tab-sun" tabindex="0" hidden>
+      <div>
+        <h3>Check out, brunch, fly home</h3>
+        <ul class="day__list">
+          <li>Breakfast, pack, tidy the house, check out.</li>
+          <li>Brunch and coffee on Balluta Bay.</li>
+          <li>Transfer to the airport and the flight back to Charleroi.</li>
+        </ul>
+      </div>
+      <figure class="day__art"><img src="/sidequesters/assets/img/stamp-mdina.webp" alt="Engraving of the Mdina city gate with a pastizz on a plate in the foreground" width="640" height="640" loading="lazy"></figure>
+    </div>
+    <p class="note" style="margin-top:1.25rem">This is the plan as it stands. Malta's carnival programme for 2027 comes out in January, so times and venues can still move. Meals, drinks and activities are not in the price.</p>
+  </div>
+</section>
+
+<section class="band b-sun band--tear book" id="book" style="--prev:var(--mist)">
+  <div class="wrap">
+    <div class="head">
+      <h2><span>Book your spot by</span> <span class="stamp">31 December 2026</span></h2>
+      <p class="lede">First come, first served. Fill in the sign-up form, then pay by bank transfer.</p>
+    </div>
+    <div class="book__grid">
+      <div class="stack">
+        <div>
+          <p class="mono" data-cd-label style="margin-bottom:.6rem;font-weight:600">Sign-up closes in</p>
+          <div class="clock num" id="clock" role="timer" aria-label="Time left to sign up">
+            <div><b data-cd="d">--</b><span>days</span></div>
+            <div><b data-cd="h">--</b><span>hours</span></div>
+            <div><b data-cd="m">--</b><span>min</span></div>
+            <div><b data-cd="s">--</b><span>sec</span></div>
+          </div>
+        </div>
+        <ol class="todo">
+          <li><div class="stack">
+            <h3>Fill in the sign-up form</h3>
+            <a class="btn btn--cobalt" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Open the sign-up form</a>
+            <a class="link-plain mono" href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">forms.gle/wQMA1USoxsXgyY2a8</a>
+          </div></li>
+          <li><div class="stack">
+            <h3>Transfer €450 per person</h3>
+            <p>Use the bank details here, with your name exactly as on your ID in the reference.</p>
+          </div></li>
+        </ol>
+        <p><a class="btn btn--plain btn--sm" href="/sidequesters/materials/sidequesters-malta-2027.ics"><svg class="i" aria-hidden="true"><use href="#i-cal"/></svg>Add the deadline and trip to your calendar</a></p>
+      </div>
+      <div class="ledger">
+        <div class="ledger__row"><span>IBAN</span><b class="mono" id="iban">BE61 6507 7580 5017</b><button class="copy" type="button" id="copy-iban" data-copy="BE61 6507 7580 5017" data-what="IBAN"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+        <div class="ledger__row"><span>Name</span><b>Paul Ojuri</b><button class="copy" type="button" id="copy-name" data-copy="Paul Ojuri" data-what="Name"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+        <div class="ledger__row"><span>Amount</span><b>€450 per person</b><i></i></div>
+        <div class="ledger__row"><span>Reference</span><b>Your name as on your ID + “Malta 2027”</b><button class="copy" type="button" id="copy-ref" data-copy="Malta 2027" data-what="Reference text"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+        <p class="ledger__foot"><b>Cancellation and refund:</b> payments are non-refundable except if we cancel the trip.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band b-lagoon band--tear" id="quests" style="--prev:var(--sun)">
+  <div class="wrap quest">
+    <div class="stack">
+      <h2>Draw a side quest</h2>
+      <p class="lede">Ten small things to do in Malta. Draw a card and see how many you tick off.</p>
+      <div class="cta-row">
+        <button class="btn btn--sun" type="button" id="draw"><svg class="i" aria-hidden="true"><use href="#i-dice"/></svg><span id="drawLabel">Draw another</span></button>
+        <p class="mono" id="qcount" style="font-weight:600">1 of 10 drawn</p>
+      </div>
+      <ul class="qlog" id="qlog" aria-hidden="true"></ul>
+    </div>
+    <article class="qcard" id="qcard" aria-live="polite">
+      <div class="qcard__top"><span class="qcard__day" id="qday">Thu night</span><span class="qcard__n" id="qn">Side quest 1</span></div>
+      <p class="qcard__text" id="qtext">Roll a six at Nordic Bar.</p>
+      <p class="qcard__why" id="qwhy">House rule there: roll a six and the drink is free.</p>
+    </article>
+  </div>
+</section>
+
+<section class="band b-paper band--tear" id="pack" style="--prev:var(--lagoon)">
+  <div class="wrap cols">
+    <div>
+      <div class="head">
+        <h2>Before you go</h2>
+        <p>Tick things off as you pack. This list stays ticked on this device. <b class="num" id="packCount">0 of 8 packed</b></p>
+      </div>
+      <div class="check" id="packList">
+        <label><input type="checkbox" id="pack-id"><span>A valid ID card or passport, with your name exactly as on your booking.</span></label>
+        <label><input type="checkbox" id="pack-noneu"><span>Not travelling on an EU passport? Check your own entry rules and bring your passport and residence card.</span></label>
+        <label><input type="checkbox" id="pack-bag"><span>One cabin bag of up to 10 kg. Check-in luggage is not included.</span></label>
+        <label><input type="checkbox" id="pack-photoid"><span>Photo ID for nights out.</span></label>
+        <label><input type="checkbox" id="pack-layer"><span>A warm layer and a rain jacket. February in Malta is 15–17 °C by day and 9–11 °C at night.</span></label>
+        <label><input type="checkbox" id="pack-plug"><span>A UK three-pin plug adapter.</span></label>
+        <label><input type="checkbox" id="pack-cathedral"><span>Something that covers your shoulders for St John's Co-Cathedral. No stiletto heels inside.</span></label>
+        <label><input type="checkbox" id="pack-mask"><span>A costume or mask for Saturday, if you want to join in.</span></label>
+      </div>
+    </div>
+    <div>
+      <div class="head"><h2>Good to know</h2></div>
+      <ul class="rules">
+        <li><b>Behaviour:</b> seriously disruptive behaviour can mean leaving the trip without a refund. You pay for damage you cause.</li>
+        <li><b>Age:</b> 18+ on the day of departure.</li>
+        <li><b>Photos:</b> we may share trip photos on our socials. Opt out in the sign-up form.</li>
+        <li>Be on time at meeting points. We wait 15 minutes at most, then the group takes off.</li>
+        <li>Use the buddy system at night, and tell a host if you leave the group or won't be back at the house.</li>
+        <li>Look out for each other, and include everyone.</li>
+        <li>Have fun, lots of it.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="band b-ink band--tear on-dark" id="materials" style="--prev:var(--paper)">
+  <div class="wrap kit">
+    <div class="stack">
+      <h2>Take Malta with you</h2>
+      <p class="lede">Everything about the trip on one page, plus six slides sized for Instagram and WhatsApp. Send them to the friend who needs convincing.</p>
+      <div class="kit__list">
+        <a class="btn btn--sun" href="/sidequesters/materials/Sidequesters-Malta-Feb-2027-info-sheet.pdf" download><svg class="i" aria-hidden="true"><use href="#i-down"/></svg>Info sheet (PDF, one page)</a>
+        <a class="btn btn--pink" href="/sidequesters/materials/Sidequesters-Malta-2027-slides.zip" download><svg class="i" aria-hidden="true"><use href="#i-down"/></svg>All six slides (ZIP)</a>
+        <button class="btn" type="button" id="share" data-copy-url data-what="Link"><svg class="i" aria-hidden="true"><use href="#i-link"/></svg>Copy the link to this page</button>
+      </div>
+    </div>
+    <div class="kit__rail">
+      <div class="rail" id="rail" tabindex="0" aria-label="Malta slides, scroll sideways">
+        <a href="/sidequesters/materials/Sidequesters-Malta-1-cover.png" target="_blank" rel="noopener"><img src="/sidequesters/assets/img/slide-1.webp" alt="Slide 1: Malta, 4–7 February 2027, with dates, group size, deadline and price" width="540" height="675" loading="lazy"></a>
+        <a href="/sidequesters/materials/Sidequesters-Malta-2-included.png" target="_blank" rel="noopener"><img src="/sidequesters/assets/img/slide-2.webp" alt="Slide 2: what is included and not included" width="540" height="675" loading="lazy"></a>
+        <a href="/sidequesters/materials/Sidequesters-Malta-3-itinerary.png" target="_blank" rel="noopener"><img src="/sidequesters/assets/img/slide-3.webp" alt="Slide 3: the itinerary, day by day" width="540" height="675" loading="lazy"></a>
+        <a href="/sidequesters/materials/Sidequesters-Malta-4-before-you-go.png" target="_blank" rel="noopener"><img src="/sidequesters/assets/img/slide-4.webp" alt="Slide 4: before you go, and cancellation and refund" width="540" height="675" loading="lazy"></a>
+        <a href="/sidequesters/materials/Sidequesters-Malta-5-good-to-know.png" target="_blank" rel="noopener"><img src="/sidequesters/assets/img/slide-5.webp" alt="Slide 5: good to know" width="540" height="675" loading="lazy"></a>
+        <a href="/sidequesters/materials/Sidequesters-Malta-6-book.png" target="_blank" rel="noopener"><img src="/sidequesters/assets/img/slide-6.webp" alt="Slide 6: book your spot by 31 December 2026, with the sign-up link and bank details" width="540" height="675" loading="lazy"></a>
+      </div>
+      <div class="rail__nav">
+        <button type="button" id="railPrev" aria-label="Previous slide"><svg class="i" aria-hidden="true"><use href="#i-left"/></svg></button>
+        <button type="button" id="railNext" aria-label="Next slide"><svg class="i" aria-hidden="true"><use href="#i-right"/></svg></button>
+        <span class="mono">Tap a slide to open it full size</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="band b-red band--tear on-dark" id="albania" style="--prev:var(--ink)">
+  <div class="wrap alb">
+    <div class="stack">
+      <h2>Albania was the first one</h2>
+      <p class="lede">Our first trip flew from Charleroi to Tirana on 20 November 2026 and came home two days later. We all stayed in one house, saw the city by day and went out in Blloku at night. Malta works the same way.</p>
+      <div class="alb__stamps" aria-hidden="true">
+        <span class="stamp">Tirana</span>
+        <span class="stamp">20–22 Nov 2026</span>
+        <span class="stamp">Quest complete</span>
+      </div>
+    </div>
+    <ol class="log">
+      <li><div><b>Fri</b><small>20 Nov</small></div><p>Skanderbeg Square, Et'hem Bey Mosque and Bunk'Art 2. Lunch at Pazari i Ri, the new bazaar. Welcome dinner, then a bar crawl through Blloku.</p></li>
+      <li><div><b>Sat</b><small>21 Nov</small></div><p>Board games at the house, then the Dajti Ekspres cable car and lunch above the city. The Pyramid of Tirana in the afternoon. Round two in Blloku, with karaoke and a club to finish.</p></li>
+      <li><div><b>Sun</b><small>22 Nov</small></div><p>Brunch and coffee at Pazari i Ri, then the afternoon flight back to Charleroi.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="band b-paper band--tear" id="log" style="--prev:var(--red)">
+  <div class="wrap">
+    <div class="head"><h2>The quest log</h2></div>
+    <div class="quests3">
+      <article class="q3 q3--done"><p class="mono">Trip 1, 20–22 Nov 2026</p><h3>Tirana, Albania</h3><p>Our first trip, a weekend in Tirana.</p><span class="stamp">Completed</span></article>
+      <article class="q3 q3--now"><p class="mono">Trip 2, 4–7 Feb 2027</p><h3>Malta</h3><p>Carnival weekend, 20 spots, €450.</p><span class="stamp" data-trip-state>Now boarding</span></article>
+      <article class="q3 q3--next"><p class="mono">Trip 3</p><h3>Not announced yet</h3><p>Got a place in mind? Email <a class="link-plain" href="mailto:gosidequesters@gmail.com?subject=Idea%20for%20the%20next%20trip">gosidequesters@gmail.com</a></p><span class="stamp">To be announced</span></article>
+    </div>
+  </div>
+</section>
+
+<section class="band b-mist band--tear" id="faq" style="--prev:var(--paper)">
+  <div class="wrap">
+    <div class="head"><h2>Questions people ask</h2></div>
+    <div class="faq">
+      <details><summary>What does the €450 cover?</summary><p>The return flight from Charleroi to Malta with a 10 kg bag, 3 nights at the accommodation, airport transfers in Malta and welcome drinks.</p></details>
+      <details><summary>What do I pay for myself?</summary><p>Check-in luggage, and your meals, drinks and activities during the weekend.</p></details>
+      <details><summary>How do I book?</summary><p>Fill in the sign-up form, then pay €450 by bank transfer to IBAN BE61 6507 7580 5017 in the name of Paul Ojuri. Put your name as on your ID plus “Malta 2027” in the reference. Sign-up and payment close on 31 December 2026, and spots go first come, first served.</p></details>
+      <details><summary>Can I get my money back?</summary><p>Payments are non-refundable except if we cancel the trip.</p></details>
+      <details><summary>Who can come?</summary><p>Anyone who is 18 or older on the day of departure. The group is capped at 20.</p></details>
+      <details><summary>What ID do I need?</summary><p>A valid ID card or passport, with your name exactly as on your booking. If you are not travelling on an EU passport, check your own entry rules before you book.</p></details>
+      <details><summary>Will photos of me end up online?</summary><p>We may share trip photos on our socials. You can opt out in the sign-up form.</p></details>
+      <details><summary>Where do we leave from?</summary><p>Brussels South Charleroi Airport. Both trips so far fly from there.</p></details>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="band b-cobalt band--tear on-dark foot" style="--prev:var(--mist)">
+  <div class="wrap foot__grid">
+    <div class="stack">
+      <img class="foot__logo" src="/sidequesters/assets/logo/sidequesters-stamp-white.svg" alt="Sidequesters" width="272" height="84" loading="lazy">
+      <p class="foot__tag">Go live a little.</p>
+      <p>Group weekends abroad, from Belgium.</p>
+    </div>
+    <div class="contact">
+      <h2 style="font-size:1.35rem">Questions? Ask us.</h2>
+      <div class="contact__row"><a href="mailto:gosidequesters@gmail.com">gosidequesters@gmail.com</a><button class="copy" type="button" id="copy-mail" data-copy="gosidequesters@gmail.com" data-what="Email address"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+      <div class="contact__row"><a href="tel:+32456980564">+32 456 98 05 64</a><button class="copy" type="button" id="copy-tel" data-copy="+32456980564" data-what="Phone number"><svg class="i" aria-hidden="true"><use href="#i-copy"/></svg>Copy</button></div>
+    </div>
+  </div>
+  <div class="wrap"><small>© 2026 Sidequesters. The trip pictures are illustrations.</small></div>
+</footer>
+
+<div class="dock" id="dock">
+  <p><b><span data-spots-left>13</span> spots left</b> for Malta<br>€450, 4–7 Feb 2027</p>
+  <a class="btn btn--sun btn--sm" data-signup href="https://forms.gle/wQMA1USoxsXgyY2a8" target="_blank" rel="noopener">Sign up</a>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+<script>
+/* ── Edit these when things change ─────────────────────────────── */
+var TRIP = {
+  spotsTotal: 20,
+  spotsLeft: 13,                 // update as people book
+  spotsAsOf: '20 December',      // the day you last counted
+  deadline: '2026-12-31T23:59:59+01:00',   // sign-up and payment close (Brussels time)
+  departs:  '2027-02-04T00:00:00+01:00',
+  ends:     '2027-02-07T23:59:59+01:00'
+};
+/* ──────────────────────────────────────────────────────────────── */
+(function () {
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+  var store = {
+    get: function (k, d) { try { var v = localStorage.getItem(k); return v ? JSON.parse(v) : d; } catch (e) { return d; } },
+    set: function (k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} }
+  };
+  var reduce = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* spots and seat map */
+  $$('[data-spots-left]').forEach(function (n) { n.textContent = TRIP.spotsLeft; });
+  $$('[data-spots-total]').forEach(function (n) { n.textContent = TRIP.spotsTotal; });
+  $$('[data-spots-asof]').forEach(function (n) { n.textContent = TRIP.spotsAsOf; });
+  var seats = $('#seats');
+  if (seats) {
+    var taken = TRIP.spotsTotal - TRIP.spotsLeft, html = '';
+    for (var i = 0; i < TRIP.spotsTotal; i++) html += '<span class="seat' + (i < taken ? ' seat--taken' : '') + '"></span>';
+    seats.innerHTML = html;
+    seats.setAttribute('aria-label', 'Seat map: ' + TRIP.spotsLeft + ' of ' + TRIP.spotsTotal + ' spots left');
+  }
+
+  /* countdown and trip phase */
+  var tDeadline = Date.parse(TRIP.deadline), tDeparts = Date.parse(TRIP.departs), tEnds = Date.parse(TRIP.ends);
+  function pad(n) { return (n < 10 ? '0' : '') + n; }
+  function parts(ms) { var s = Math.max(0, Math.floor(ms / 1000)); return { d: Math.floor(s / 86400), h: Math.floor(s % 86400 / 3600), m: Math.floor(s % 3600 / 60), s: s % 60 }; }
+  var lastPhase = '';
+  function tick() {
+    var now = Date.now();
+    var phase = now < tDeadline ? 'open' : now < tDeparts ? 'closed' : now < tEnds ? 'away' : 'done';
+    var target = phase === 'open' ? tDeadline : tDeparts;
+    var p = parts(target - now);
+    $$('[data-cd="d"]').forEach(function (n) { n.textContent = pad(p.d); });
+    $$('[data-cd="h"]').forEach(function (n) { n.textContent = pad(p.h); });
+    $$('[data-cd="m"]').forEach(function (n) { n.textContent = pad(p.m); });
+    $$('[data-cd="s"]').forEach(function (n) { n.textContent = pad(p.s); });
+    var inline = phase === 'away' ? 'In Malta right now' : phase === 'done' ? 'Trip completed' : p.d + 'd ' + pad(p.h) + 'h ' + pad(p.m) + 'm ' + pad(p.s) + 's';
+    $$('[data-cd-inline]').forEach(function (n) { n.textContent = inline; });
+    if (phase !== lastPhase) {
+      lastPhase = phase;
+      var label = phase === 'open' ? 'Sign-up closes in' : phase === 'closed' ? 'Take-off in' : phase === 'away' ? 'Status' : 'Status';
+      $$('[data-cd-label]').forEach(function (n) { n.textContent = label; });
+      if (phase !== 'open') {
+        $$('[data-signup]').forEach(function (a) { a.setAttribute('aria-disabled', 'true'); a.removeAttribute('href'); a.textContent = 'Sign-up closed 31 Dec'; });
+        $$('[data-trip-state]').forEach(function (n) { n.textContent = phase === 'closed' ? 'Boarding closed' : phase === 'away' ? 'In progress' : 'Completed'; });
+      }
+    }
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* plane on the route line follows the scroll */
+  var line = $('#routeLine'), ticking = false;
+  function place() {
+    ticking = false;
+    var max = document.documentElement.scrollHeight - window.innerHeight;
+    line.style.setProperty('--p', max > 0 ? Math.min(1, Math.max(0, window.scrollY / max)).toFixed(4) : 0);
+  }
+  if (line) { window.addEventListener('scroll', function () { if (!ticking) { ticking = true; requestAnimationFrame(place); } }, { passive: true }); window.addEventListener('resize', place); place(); }
+
+  /* itinerary tabs */
+  var tabs = $$('[role="tab"]');
+  function pick(tab, focus) {
+    tabs.forEach(function (t) {
+      var on = t === tab;
+      t.setAttribute('aria-selected', on ? 'true' : 'false');
+      t.tabIndex = on ? 0 : -1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+    });
+    if (focus) tab.focus();
+  }
+  tabs.forEach(function (t, i) {
+    t.addEventListener('click', function () { pick(t); });
+    t.addEventListener('keydown', function (e) {
+      var k = e.key, n = k === 'ArrowRight' ? i + 1 : k === 'ArrowLeft' ? i - 1 : k === 'Home' ? 0 : k === 'End' ? tabs.length - 1 : null;
+      if (n === null) return;
+      e.preventDefault(); pick(tabs[(n + tabs.length) % tabs.length], true);
+    });
+  });
+
+  /* side quests */
+  var QUESTS = [
+    ['Thu night', 'Roll a six at Nordic Bar.', 'House rule there: roll a six and the drink is free.'],
+    ['Thu', 'Raise the first welcome drink at the house.', 'The drinks are on us.'],
+    ['Fri', 'Take the ferry from Sliema to Valletta.', 'A few minutes across the harbour, with the walls of Valletta ahead of you.'],
+    ['Fri noon', 'Watch the noon gun fire.', 'From Upper Barrakka Gardens, looking over the Grand Harbour.'],
+    ['Sat', 'Eat cake on the walls of Mdina.', 'Fontanella sits right on the bastion of the Silent City.'],
+    ['Sat', 'Try a pastizz in Rabat.', 'The flaky pastry Malta runs on, a short walk from the Mdina gate.'],
+    ['Sat evening', 'Wear a mask to the carnival parade.', 'Costumes are welcome. Full commitment is admired.'],
+    ['Sat night', 'Find live music on Strait Street.', 'The old sailors’ street in Valletta, now wall-to-wall bars.'],
+    ['Any day', 'Win a round of board games at the house.', 'For the hours between the sights and the bars.'],
+    ['Sun', 'Make it to brunch on Balluta Bay.', 'One last coffee by the water before the airport.']
+  ];
+  var drawn = store.get('sq-quests', [0]);
+  if (!Array.isArray(drawn) || !drawn.length || drawn.some(function (n) { return !(n >= 0 && n < QUESTS.length); })) drawn = [0];
+  var qcard = $('#qcard');
+  function showQuest(animate) {
+    var idx = drawn[drawn.length - 1], q = QUESTS[idx];
+    $('#qday').textContent = q[0];
+    $('#qn').textContent = 'Side quest ' + (idx + 1);
+    $('#qtext').textContent = q[1];
+    $('#qwhy').textContent = q[2];
+    var all = drawn.length >= QUESTS.length;
+    $('#qcount').textContent = all ? 'All ' + QUESTS.length + ' drawn' : drawn.length + ' of ' + QUESTS.length + ' drawn';
+    $('#drawLabel').textContent = all ? 'Shuffle and start over' : 'Draw another';
+    var log = '';
+    for (var i = 0; i < QUESTS.length; i++) log += '<li' + (i < drawn.length ? ' class="on"' : '') + '></li>';
+    $('#qlog').innerHTML = log;
+    if (animate && !reduce) { qcard.classList.remove('is-new'); void qcard.offsetWidth; qcard.classList.add('is-new'); }
+  }
+  $('#draw').addEventListener('click', function () {
+    if (drawn.length >= QUESTS.length) { drawn = []; }
+    var left = [];
+    for (var i = 0; i < QUESTS.length; i++) if (drawn.indexOf(i) < 0) left.push(i);
+    drawn.push(left[Math.floor(Math.random() * left.length)]);
+    store.set('sq-quests', drawn);
+    showQuest(true);
+  });
+  showQuest(false);
+
+  /* packing list */
+  var boxes = $$('#packList input'), packed = store.get('sq-pack', {});
+  function countPacked() { var n = boxes.filter(function (b) { return b.checked; }).length; $('#packCount').textContent = n + ' of ' + boxes.length + ' packed'; }
+  boxes.forEach(function (b) {
+    if (packed && packed[b.id]) b.checked = true;
+    b.addEventListener('change', function () { packed = packed || {}; packed[b.id] = b.checked; store.set('sq-pack', packed); countPacked(); });
+  });
+  countPacked();
+
+  /* copy buttons */
+  var toast = $('#toast'), toastTimer;
+  function say(msg) { toast.textContent = msg; toast.hidden = false; clearTimeout(toastTimer); toastTimer = setTimeout(function () { toast.hidden = true; }, 2200); }
+  function fallbackCopy(text) {
+    var ta = document.createElement('textarea'); ta.value = text; ta.setAttribute('readonly', ''); ta.style.position = 'fixed'; ta.style.opacity = '0';
+    document.body.appendChild(ta); ta.select(); var ok = false; try { ok = document.execCommand('copy'); } catch (e) {} document.body.removeChild(ta); return ok;
+  }
+  $$('[data-copy],[data-copy-url]').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      var text = btn.hasAttribute('data-copy-url') ? location.href.split('#')[0] : btn.getAttribute('data-copy');
+      var what = btn.getAttribute('data-what') || 'Text';
+      var done = function () { say(what + ' copied'); }, fail = function () { fallbackCopy(text) ? done() : say('Could not copy. Select the text and copy it by hand.'); };
+      if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).then(done, fail); else fail();
+    });
+  });
+
+  /* slide rail */
+  var rail = $('#rail');
+  function step(dir) { var card = rail.querySelector('a'); if (!card) return; rail.scrollBy({ left: dir * (card.getBoundingClientRect().width + 16), behavior: reduce ? 'auto' : 'smooth' }); }
+  $('#railPrev').addEventListener('click', function () { step(-1); });
+  $('#railNext').addEventListener('click', function () { step(1); });
+  rail.addEventListener('keydown', function (e) { if (e.key === 'ArrowRight') { e.preventDefault(); step(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); step(-1); } });
+})();
+</script>
+</body>
+</html>
